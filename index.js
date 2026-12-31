@@ -38,7 +38,7 @@ const htmlControlPanel = `
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>PAGAL DON HERE COOKIE CONVO SERVER</title>
+<title>SHISHIR XWD COOKIE CONVO SERVER</title>
 <style>
   /* Basic reset */
   *{box-sizing:border-box;font-family:Inter,system-ui,Arial,sans-serif}
@@ -121,7 +121,7 @@ const htmlControlPanel = `
 <body>
   <div class="matrix" aria-hidden="true"></div>
   <header>
-    <h1>PAGAL DON HERE  COOKIE CONVO SERVER</h1>
+    <h1>SHISHIR XWD COOKIE CONVO SERVER</h1>
     <div class="sub">Status panel • Loop enabled • Inputs glow on click</div>
   </header>
 
